@@ -1,7 +1,7 @@
-{
+﻿{
   "name": "nebula-portfolio",
   "version": "1.0.0",
-  "author": "daniellopez882 <daniellopezorta39@gmail.com>",
+  "author": "daniellopez882 <taha.coder.work@gmail.com>",
   "private": true,
   "scripts": {
     "dev": "next dev",
